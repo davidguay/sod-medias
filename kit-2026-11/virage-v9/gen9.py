@@ -54,8 +54,8 @@ h1 em{{font-style:italic;color:#e3bf74}}
 </style>"""
 
 
-def foot(cta="ÉCRIS-MOI DÉMO"):
-    return f'<div class=foot><span class=u>STRATEGIEOPTIMALEDIGITALE.COM</span><span class=c>{cta}</span></div>'
+def foot(cta=None):
+    return '<div class=foot><span class=u>STRATEGIEOPTIMALEDIGITALE.COM</span></div>'
 
 
 def head(chip, title, sub=""):
@@ -126,9 +126,8 @@ P["v9-00-5-coups"] = (
         "Des relances qui partent toutes seules",
         "Une app terrain et des portails clients",
         "Savoir ce que ton marketing rapporte"], 1))
-    + '</div><div class=offer><div class=big>2 500 $ <em>pour 5 blocs</em></div>'
-    '<div class=sm>50 % à la signature. L\'autre 50 % quand t\'es 100 % satisfait.<br>1er mois gratuit, ensuite 497 $/mois.</div>'
-    '<div class=tx>PRIX AVANT TAXES</div></div></div>' + foot())
+    + '</div><div class=offer><div class=big>Ton forfait <em>à la carte</em></div>'
+    '<div class=sm>Choisis seulement ce dont t\'as besoin.<br>50 % à la signature. L\'autre 50 % quand t\'es 100 % satisfait.</div></div></div>' + foot())
 
 P["v9-06-appels-manques"] = edu("CALCUL · ENTREPRENEURS", "Combien te coûtent<br><em>tes appels manqués?</em>",
     '<div class=h>LA FORMULE</div>'
